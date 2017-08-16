@@ -1,0 +1,1 @@
+This is the roadmap to be discussed for the OpenSDS NBP Project. Currently, this project is in alpha stage, and this roadmap indicates our destination to publish a productizable release.
