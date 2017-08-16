@@ -7,6 +7,7 @@ however the OpenSDS NBP project repo should always have the most up-to-date vers
 
 The NBP project will also seek to collaborate with other upstream open source communities
 such as Cloud Native Computing Foundation, Docker, OpenStack, and Open Container Initiative.
+
 Here are some highlight pages below:
 
 * [OpenSDS NBP Project Roadmap](OpenSDS-Controller-Project-Roadmap)
