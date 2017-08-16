@@ -10,4 +10,4 @@ such as Cloud Native Computing Foundation, Docker, OpenStack, and Open Container
 
 Here are some highlight pages below:
 
-* [OpenSDS NBP Project Roadmap](OpenSDS-Controller-Project-Roadmap)
+* [OpenSDS NBP Project Roadmap](OpenSDS-NBP-Project-Roadmap)
