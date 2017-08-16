@@ -17,6 +17,6 @@ Participate in the OpenSDS first release, and [CSI](https://github.com/container
 
 ## 0.0.1 (Q4.2017)
 
-Project Base Environment
-Project Base Framework
-OpenSDS-CSI Plugin Feature
+* Project Base Environment
+* Project Base Framework
+* OpenSDS-CSI Plugin Feature
