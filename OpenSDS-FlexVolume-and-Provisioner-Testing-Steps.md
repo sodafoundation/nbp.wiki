@@ -30,7 +30,7 @@
 	```
 	git clone https://github.com/kubernetes/kubernetes.git
 	cd kubernetes
-	git co v1.9.0-beta.0
+	git checkout v1.9.0-beta.0
 	make
 	RUNTIME_CONFIG=settings.k8s.io/v1alpha1=true AUTHORIZATION_MODE=Node,RBAC hack/local-up-cluster.sh -O
 	```
