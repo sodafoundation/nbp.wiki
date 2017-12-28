@@ -2,21 +2,27 @@ This is the roadmap to be discussed for the OpenSDS NBP Project. Currently, this
 
 ## Project Scopes
 
-The scope of NBP project includes all the neccessary NorthBound Plugins for
-OpenSDS Controller. The fisrt goal is to finish the OpenSDS-CSI Plugin.
+These are some initial scopes that illustrate the destination of this project.
 
-## Planned Deliverables
+- External Provisioner
 
-Documentations and binary packeages.
+- FlexVolume Plugin for OpenSDS
 
-## Release Schedule
+- CSI Plugin for OpenSDS
 
-Participate in the OpenSDS first release, and [CSI](https://github.com/container-storage-interface/) first release.
+## Zealand Release (Q4.2017)
 
-## 0.0.x Releases (alpha)
+- Project Base Framework.
+- Implemented the Dynamic Provisioner of Kubernetes
+- Implemented the FlexVolume driver of Kubernetes
+- Supported host mount protocol ISCSI
+- Supported host mount protocol RBD
 
-## 0.0.1 (Q4.2017)
+## Aruba Release (H1.2018)
 
-* Project Base Environment
-* Project Base Framework
-* OpenSDS-CSI Plugin Feature
+The features list is under discussion:
+
+- Stable CSI Plugin for OpenSDS with [CSI](https://github.com/container-storage-interface/)
+
+## Bali Release
+TBD
