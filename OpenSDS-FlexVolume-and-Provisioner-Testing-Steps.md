@@ -97,7 +97,7 @@ For testing you can deploy OpenSDS referring [Local Cluster Installation with LV
 	mkdir -p /usr/libexec/kubernetes/kubelet-plugins/volume/exec/opensds.io~opensds/
 	cp $GOPATH/src/github.com/opensds/nbp/flexvolume/opensds /usr/libexec/kubernetes/kubelet-plugins/volume/exec/opensds.io~opensds/
 	```  
-	Note: OpenSDS FlexVolume will get the opensds api endpoint from the environment variable `OPENSDS_ENDPOINT`, if you don't specify it, the FlexVloume will use the default vaule: `http://127.0.0.1:50040`. if you want to specify the `OPENSDS_ENDPOINT` executing command `export OPENSDS_ENDPOINT=http://ip:50040` and restart the k8s local cluster.
+	Note: OpenSDS FlexVolume will get the opensds api endpoint from the environment variable `OPENSDS_ENDPOINT`, if you don't specify it, the FlexVloume will use the default value: `http://127.0.0.1:50040`. If you want to specify the `OPENSDS_ENDPOINT`, execute the command `export OPENSDS_ENDPOINT=http://ip:50040` and restart the k8s local cluster.
 
 * Build the provisioner docker image.
 
@@ -113,7 +113,7 @@ For testing you can deploy OpenSDS referring [Local Cluster Installation with LV
 	kubectl create -f clusterrole.yaml
 	kubectl create -f clusterrolebinding.yaml
 	```
-* Create provisioner pod.
+* Create provisioner pod. Modify the IP address of the endpoint in pod-provisioner.yaml.
 	```
 	kubectl create -f pod-provisioner.yaml
 	```
