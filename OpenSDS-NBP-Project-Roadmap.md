@@ -12,7 +12,7 @@ These are some initial scopes that illustrate the destination of this project.
 
 ## Zealand Release (Q4.2017)
 
-- Project Base Framework.
+- Project Base Framework
 - Implemented the Dynamic Provisioner of Kubernetes
 - Implemented the FlexVolume driver of Kubernetes
 - Supported host mount protocol ISCSI
