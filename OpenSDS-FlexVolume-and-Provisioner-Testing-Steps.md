@@ -117,7 +117,7 @@ For testing you can deploy OpenSDS referring [Local Cluster Installation with LV
 	```
 	kubectl create -f pod-provisioner.yaml
 	```
-* You can use the following cammands to test the OpenSDS FlexVolume and Proversioner functions.
+* You can use the following commands to test the OpenSDS FlexVolume and Provisioner functions.
 
 	```
 	kubectl create -f sc.yaml              # Create StorageClass
@@ -127,7 +127,7 @@ For testing you can deploy OpenSDS referring [Local Cluster Installation with LV
 	
 	Execute the `findmnt|grep opensds` to confirm whether the volume has been provided.
 
-## Clean steps ##
+## Clean up steps ##
 
 ```
 kubectl delete -f pod-application.yaml
