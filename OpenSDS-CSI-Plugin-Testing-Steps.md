@@ -75,7 +75,7 @@
 	source /etc/profile
 	```
 
-* Download the nbp resource code.
+* Download nbp source code.
 	
 	using go get
 	```
