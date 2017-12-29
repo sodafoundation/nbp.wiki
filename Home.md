@@ -15,3 +15,4 @@ such as Cloud Native Computing Foundation, Docker, OpenStack, and Open Container
 
 ## Installation and Testing
 * [OpenSDS FlexVolume and Provisioner Testing Steps](OpenSDS-FlexVolume-and-Provisioner-Testing-Steps)
+* [OpenSDS CSI Plugin Testing Steps](OpenSDS-CSI-Plugin-Testing-Steps)
