@@ -12,11 +12,10 @@ These are some initial scopes that illustrate the destination of this project.
 
 ## Zealand Release (Q4.2017)
 
-- Project Base Framework
-- Implemented the Dynamic Provisioner of Kubernetes
-- Implemented the FlexVolume driver of Kubernetes
-- Supported host mount protocol ISCSI
-- Supported host mount protocol RBD
+- Dynamic Provisioner of Kubernetes
+- FlexVolume driver of Kubernetes
+- CSI plugin
+- Supported host mount protocol: iSCSI and RBD
 
 ## Aruba Release (H1.2018)
 
