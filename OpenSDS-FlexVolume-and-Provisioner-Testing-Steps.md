@@ -5,7 +5,6 @@
 	```
 	root@proxy:~# cat /etc/issue
 	Ubuntu 16.04.2 LTS \n \l
-
 	```
 ### docker
 * Version information
@@ -56,11 +55,12 @@
 * You can startup the k8s local cluster by executing commands blow:
 
 	```
-	git clone https://github.com/kubernetes/kubernetes.git $HOME/kubernetes
+	cd $HOME
+	git clone https://github.com/kubernetes/kubernetes.git
 	cd $HOME/kubernetes
 	git checkout v1.9.0
 	make
-	echo alias kubectl='$HOME/k8s/kubernetes/cluster/kubectl.sh' >> /etc/profile
+	echo alias kubectl='$HOME/kubernetes/cluster/kubectl.sh' >> /etc/profile
 	RUNTIME_CONFIG=settings.k8s.io/v1alpha1=true AUTHORIZATION_MODE=Node,RBAC hack/local-up-cluster.sh -O
 	```
 
@@ -74,7 +74,7 @@
     ```
     source /etc/profile
     ```
-* Download the nbp resource code.
+* Download nbp source code.
 	
 	using go get  
 	```
