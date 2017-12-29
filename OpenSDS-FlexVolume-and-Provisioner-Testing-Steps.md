@@ -118,10 +118,7 @@
 	kubectl create -f clusterrole.yaml
 	kubectl create -f clusterrolebinding.yaml
 	```
-* Create provisioner pod.
-	```
-	kubectl create -f pod-provisioner.yaml
-	```
+
 * Change the opensds endpoint IP in pod-provisioner.yaml   
 The IP (192.168.56.106) should be replaced with the OpenSDS osdslet actual endpoint IP.
     ```yaml
@@ -139,6 +136,11 @@ The IP (192.168.56.106) should be replaced with the OpenSDS osdslet actual endpo
             - "-endpoint=http://192.168.56.106:50040" # should be replaced
           imagePullPolicy: "IfNotPresent"
     ```
+
+* Create provisioner pod.
+	```
+	kubectl create -f pod-provisioner.yaml
+	```
 
 * You can use the following cammands to test the OpenSDS FlexVolume and Proversioner functions.
 
