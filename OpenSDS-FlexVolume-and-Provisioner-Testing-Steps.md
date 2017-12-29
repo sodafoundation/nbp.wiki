@@ -1,6 +1,6 @@
 ## Prerequisite ##
 ### ubuntu
-* Version infomation
+* Version information
 
 	```
 	root@proxy:~# cat /etc/issue
@@ -11,7 +11,7 @@
 * Version information
 
 	```
-	root@proxy:~# docker version 
+	root@proxy:~# docker version
 	Client:
 	 Version:      1.12.6
 	 API version:  1.24
@@ -30,7 +30,7 @@
 	```
 
 ### [golang](https://redirector.gvt1.com/edgedl/go/go1.9.2.linux-amd64.tar.gz) 
-* Version infomation
+* Version information
 
 	```
 	root@proxy:~# go version
