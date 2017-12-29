@@ -1,5 +1,3 @@
-# OpenSDS FlexVolume and Provisioner Testing Steps #
-
 ## Prerequisite ##
 ### ubuntu
 * Version infomation
