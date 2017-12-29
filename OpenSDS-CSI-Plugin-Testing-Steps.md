@@ -93,7 +93,7 @@
 	make docker
 	```
 	
-    CSI plug-in named ```k8scsi/opensdsplugin``` can be found by ```docker ps```.
+	CSI plug-in named ```k8scsi/opensdsplugin``` can be found by ```docker ps```.
 
 * Configure opensds endpoint IP
 
@@ -101,7 +101,7 @@
 	vi csi/server/deploy/kubernetes/csi-configmap-opensdsplugin.yaml
 	```
 
-The IP (127.0.0.1) should be replaced with the opensds actual endpoint IP.
+	The IP (127.0.0.1) should be replaced with the opensds actual endpoint IP.
 	```yaml
 	kind: ConfigMap
 	apiVersion: v1
@@ -118,13 +118,13 @@ The IP (127.0.0.1) should be replaced with the opensds actual endpoint IP.
 	kubectl create -f csi/server/deploy/kubernetes
 	```
 
-    After this three pods can be found by ```kubectl get pods``` like below:
+	After this three pods can be found by ```kubectl get pods``` like below:
 
-    - csi-provisioner-opensdsplugin
-    - csi-attacher-opensdsplugin
-    - csi-nodeplugin-opensdsplugin
+	- csi-provisioner-opensdsplugin
+	- csi-attacher-opensdsplugin
+	- csi-nodeplugin-opensdsplugin
 
-    You can find more design details from
+	You can find more design details from
     [CSI Volume Plugins in Kubernetes Design Doc](https://github.com/kubernetes/community/blob/master/contributors/design-proposals/storage/container-storage-interface.md)
 
 * Create example nginx application
@@ -133,8 +133,9 @@ The IP (127.0.0.1) should be replaced with the opensds actual endpoint IP.
 	kubectl create -f csi/server/examples/kubernetes/nginx.yaml
 	```
 
-    This example will mount a opensds volume into ```/var/lib/www/html```.
-    You can use the following command to inspect into nginx container to verify it.
+	This example will mount a opensds volume into ```/var/lib/www/html```.
+
+	You can use the following command to inspect into nginx container to verify it.
 
 	```
 	docker exec -it <nginx container id> /bin/bash
@@ -142,7 +143,7 @@ The IP (127.0.0.1) should be replaced with the opensds actual endpoint IP.
 
 ## Clean steps
 
-    Clean example nginx application and opensds CSI pods by the following commands.
+	Clean example nginx application and opensds CSI pods by the following commands.
 
 	```
 	kubectl delete -f csi/server/examples/kubernetes/nginx.yaml
