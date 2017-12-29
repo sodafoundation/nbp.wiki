@@ -14,4 +14,4 @@ such as Cloud Native Computing Foundation, Docker, OpenStack, and Open Container
 * [Minutes of Biweekly Meeting](https://docs.google.com/document/d/1TeXHFx67AvTDy-u4SClineGpiQMnpLI5yflAyP1dQjc/edit#heading=h.40u5hh8o5c2o)
 
 ## Installation and Testing
-* [OpenSDS FlexVolume and Provisioner Testing Steps](OpenSDS-FlexVolume-and-Provisioner-Testing-Steps)(Suggested)
+* [OpenSDS FlexVolume and Provisioner Testing Steps](OpenSDS-FlexVolume-and-Provisioner-Testing-Steps)
