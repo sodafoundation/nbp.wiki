@@ -6,9 +6,9 @@ These are some initial scopes that illustrate the destination of this project.
 
 - External Provisioner
 
-- FlexVolume Plugin for OpenSDS
+- FlexVolume plugin for OpenSDS
 
-- CSI Plugin for OpenSDS
+- CSI plugin for OpenSDS
 
 ## Zealand Release (Q4.2017)
 
@@ -21,7 +21,7 @@ These are some initial scopes that illustrate the destination of this project.
 
 The features list is under discussion:
 
-- Stable CSI Plugin for OpenSDS with [CSI](https://github.com/container-storage-interface/)
+- Stable CSI plugin for OpenSDS with [CSI](https://github.com/container-storage-interface/)
 
 ## Bali Release
 TBD
