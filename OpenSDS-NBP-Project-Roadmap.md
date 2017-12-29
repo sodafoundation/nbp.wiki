@@ -6,22 +6,22 @@ These are some initial scopes that illustrate the destination of this project.
 
 - External Provisioner
 
-- FlexVolume plugin for OpenSDS
+- FlexVolume plug-in for OpenSDS
 
-- CSI plugin for OpenSDS
+- CSI plug-in for OpenSDS
 
 ## Zealand Release (Q4.2017)
 
 - Dynamic Provisioner of Kubernetes
-- FlexVolume driver of Kubernetes
-- CSI plugin
+- FlexVolume plug-in of Kubernetes
+- CSI plug-in for Kubernetes
 - Supported host mount protocol: iSCSI and RBD
 
 ## Aruba Release (H1.2018)
 
 The features list is under discussion:
 
-- Stable CSI plugin for OpenSDS with [CSI](https://github.com/container-storage-interface/)
+- Stable CSI plug-in for OpenSDS with [CSI](https://github.com/container-storage-interface/)
 
 ## Bali Release
 TBD
