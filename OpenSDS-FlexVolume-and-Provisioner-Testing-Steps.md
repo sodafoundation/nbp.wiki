@@ -122,7 +122,7 @@
 	```
 	kubectl create -f pod-provisioner.yaml
 	```
-* Change the opensds endpoint IP in pod-application.yaml   
+* Change the opensds endpoint IP in pod-provisioner.yaml   
 The IP (192.168.56.106) should be replaced with the OpenSDS osdslet actual endpoint IP.
     ```yaml
     kind: Pod
