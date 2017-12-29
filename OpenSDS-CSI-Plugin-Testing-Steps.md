@@ -1,4 +1,4 @@
-## Prerequisite
+## Prerequisite ##
 
 ### ubuntu
 
@@ -114,7 +114,6 @@
 * Create opensds CSI pods.
 
 	```
-	cd $GOPATH/src/github.com/opensds/nbp/opensds-provisioner/examples
 	kubectl create -f csi/server/deploy/kubernetes
 	```
 
@@ -141,11 +140,11 @@
 	docker exec -it <nginx container id> /bin/bash
 	```
 
-## Clean steps
+## Clean steps ##
 
-	Clean example nginx application and opensds CSI pods by the following commands.
+Clean example nginx application and opensds CSI pods by the following commands.
 
-	```
-	kubectl delete -f csi/server/examples/kubernetes/nginx.yaml
-	kubectl delete -f csi/server/deploy/kubernetes/
-	```
+```
+kubectl delete -f csi/server/examples/kubernetes/nginx.yaml
+kubectl delete -f csi/server/deploy/kubernetes
+```
