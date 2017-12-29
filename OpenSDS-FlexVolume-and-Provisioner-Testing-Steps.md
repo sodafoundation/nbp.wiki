@@ -58,17 +58,24 @@
 * You can startup the k8s local cluster by excuting commands blow:
 
 	```
-	git clone https://github.com/kubernetes/kubernetes.git
-	cd kubernetes
-	git checkout v1.9.0-beta.0
+	git clone https://github.com/kubernetes/kubernetes.git $HOME/kubernetes
+	cd $HOME/kubernetes
+	git checkout v1.9.0
 	make
+	echo alias kubectl='$HOME/k8s/kubernetes/cluster/kubectl.sh' >> /etc/profile
 	RUNTIME_CONFIG=settings.k8s.io/v1alpha1=true AUTHORIZATION_MODE=Node,RBAC hack/local-up-cluster.sh -O
 	```
 
+
 ### [opensds](https://github.com/opensds/opensds) local cluster
-For testing you can deploy OpenSDS referring [Local Cluster Installation with LVM](https://github.com/opensds/opensds/wiki/Local-Cluster-Installation-with-LVM) wiki.
+* For testing purposes you can deploy OpenSDS referring the [Local Cluster Installation with LVM](https://github.com/opensds/opensds/wiki/Local-Cluster-Installation-with-LVM) wiki.
 
 ## Testing steps ##
+* Load some ENVs which is setted before.
+
+    ```
+    source /etc/profile
+    ```
 * Download the nbp resource code.
 	
 	using go get  
@@ -97,7 +104,7 @@ For testing you can deploy OpenSDS referring [Local Cluster Installation with LV
 	mkdir -p /usr/libexec/kubernetes/kubelet-plugins/volume/exec/opensds.io~opensds/
 	cp $GOPATH/src/github.com/opensds/nbp/flexvolume/opensds /usr/libexec/kubernetes/kubelet-plugins/volume/exec/opensds.io~opensds/
 	```  
-	Note: OpenSDS FlexVolume will get the opensds api endpoint from the environment variable `OPENSDS_ENDPOINT`, if you don't specify it, the FlexVloume will use the default value: `http://127.0.0.1:50040`. If you want to specify the `OPENSDS_ENDPOINT`, execute the command `export OPENSDS_ENDPOINT=http://ip:50040` and restart the k8s local cluster.
+	Note: OpenSDS FlexVolume will get the opensds api endpoint from the environment variable `OPENSDS_ENDPOINT`, if you don't specify it, the FlexVloume will use the default vaule: `http://127.0.0.1:50040`. if you want to specify the `OPENSDS_ENDPOINT` executing command `export OPENSDS_ENDPOINT=http://ip:50040` and restart the k8s local cluster.
 
 * Build the provisioner docker image.
 
@@ -113,11 +120,29 @@ For testing you can deploy OpenSDS referring [Local Cluster Installation with LV
 	kubectl create -f clusterrole.yaml
 	kubectl create -f clusterrolebinding.yaml
 	```
-* Create provisioner pod. Modify the IP address of the endpoint in pod-provisioner.yaml.
+* Create provisioner pod.
 	```
 	kubectl create -f pod-provisioner.yaml
 	```
-* You can use the following commands to test the OpenSDS FlexVolume and Provisioner functions.
+* Change the opensds endpoint IP in pod-application.yaml   
+The IP (192.168.56.106) should be replaced with the OpenSDS osdslet actual endpoint IP.
+    ```yaml
+    kind: Pod
+    apiVersion: v1
+    metadata:
+      name: opensds-provisioner
+    spec:
+      serviceAccount: opensds-provisioner
+      containers:
+        - name: opensds-provisioner
+          image: opensdsio/opensds-provisioner
+          securityContext:
+          args:
+            - "-endpoint=http://192.168.56.106:50040" # should be replaced
+          imagePullPolicy: "IfNotPresent"
+    ```
+
+* You can use the following cammands to test the OpenSDS FlexVolume and Proversioner functions.
 
 	```
 	kubectl create -f sc.yaml              # Create StorageClass
@@ -127,7 +152,7 @@ For testing you can deploy OpenSDS referring [Local Cluster Installation with LV
 	
 	Execute the `findmnt|grep opensds` to confirm whether the volume has been provided.
 
-## Clean up steps ##
+## Clean steps ##
 
 ```
 kubectl delete -f pod-application.yaml
