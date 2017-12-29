@@ -47,7 +47,7 @@
 	```
 
 ### [kubernetes](https://github.com/kubernetes/kubernetes) local cluster
-* Version infomation
+* Version information
 	```
 	root@proxy:~# kubectl version
 	Client Version: version.Info{Major:"1", Minor:"9+", GitVersion:"v1.9.0-beta.0-dirty", GitCommit:"a0fb3baa71f1559fd42d1acd9cbdd8a55ab4dfff", GitTreeState:"dirty", BuildDate:"2017-12-13T09:22:09Z", GoVersion:"go1.9.2", Compiler:"gc", Platform:"linux/amd64"}
