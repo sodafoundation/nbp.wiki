@@ -93,7 +93,7 @@
 	make docker
 	```
 	
-	CSI plug-in named ```k8scsi/opensdsplugin``` can be found by ```docker ps```.
+	CSI plug-in image named ```k8scsi/opensdsplugin``` can be found by ```docker images```.
 
 * Configure opensds endpoint IP
 
