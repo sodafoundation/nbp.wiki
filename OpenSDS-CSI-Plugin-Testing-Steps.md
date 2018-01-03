@@ -140,9 +140,9 @@
 	docker exec -it <nginx container id> /bin/bash
 	```
 
-## Clean steps ##
+## Clean up steps ##
 
-Clean example nginx application and opensds CSI pods by the following commands.
+Clean up example nginx application and opensds CSI pods by the following commands.
 
 ```
 kubectl delete -f csi/server/examples/kubernetes/nginx.yaml
