@@ -152,7 +152,7 @@ The IP (192.168.56.106) should be replaced with the OpenSDS osdslet actual endpo
 	
 	Execute the `findmnt|grep opensds` to confirm whether the volume has been provided.
 
-## Clean steps ##
+## Clean up steps ##
 
 ```
 kubectl delete -f pod-application.yaml
