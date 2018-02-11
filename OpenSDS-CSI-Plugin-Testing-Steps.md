@@ -34,7 +34,7 @@
 
 ### [golang](https://redirector.gvt1.com/edgedl/go/go1.9.2.linux-amd64.tar.gz)
 
-* Version information
+* Check golang version information
 
 	```
 	root@proxy:~# go version
@@ -50,6 +50,16 @@
 	export GOPATH=$HOME/gopath
 	```
 
+### [Etcd] (https://github.com/coreos/etcd.git) 
+* You can install etcd by executing commands blow:
+	```
+	cd $HOME
+	wget https://github.com/coreos/etcd/releases/download/v3.3.0/etcd-v3.3.0-linux-amd64.tar.gz
+	tar -xzf etcd-v3.3.0-linux-amd64.tar.gz
+	cd etcd-v3.3.0-linux-amd64
+	cp -f etcd etcdctl /usr/local/bin/
+	```
+
 ### [kubernetes](https://github.com/kubernetes/kubernetes) local cluster
 
 * You can startup the lastest k8s local cluster by executing commands blow:
@@ -63,6 +73,7 @@
 	ALLOW_PRIVILEGED=true FEATURE_GATES=CSIPersistentVolume=true,MountPropagation=true RUNTIME_CONFIG="storage.k8s.io/v1alpha1=true" LOG_LEVEL=5 hack/local-up-cluster.sh
 	```
 
+	
 ### [opensds](https://github.com/opensds/opensds) local cluster
 
 * For testing purposes you can deploy OpenSDS referring the [Local Cluster Installation with LVM](https://github.com/opensds/opensds/wiki/Local-Cluster-Installation-with-LVM) wiki.
@@ -77,14 +88,14 @@
 
 * Download nbp source code.
 	
-	using go get
-	```
-	go get -v  github.com/opensds/nbp/...
-	```  
-	or using git clone
+	using git clone
 	```
 	git clone https://github.com/opensds/nbp.git  $GOPATH/src/github.com/opensds/nbp
 	```
+	or using go get
+	```
+	go get -v  github.com/opensds/nbp/...
+	```  
 
 * Build opensds CSI plug-in docker image.
 
