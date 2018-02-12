@@ -57,7 +57,7 @@
 	wget https://github.com/coreos/etcd/releases/download/v3.3.0/etcd-v3.3.0-linux-amd64.tar.gz
 	tar -xzf etcd-v3.3.0-linux-amd64.tar.gz
 	cd etcd-v3.3.0-linux-amd64
-	cp -f etcd etcdctl /usr/local/bin/
+	sudo cp -f etcd etcdctl /usr/local/bin/
 	```
 
 ### [kubernetes](https://github.com/kubernetes/kubernetes) local cluster
