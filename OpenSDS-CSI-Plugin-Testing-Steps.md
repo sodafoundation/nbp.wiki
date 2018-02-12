@@ -50,7 +50,7 @@
 	export GOPATH=$HOME/gopath
 	```
 
-### [Etcd] (https://github.com/coreos/etcd.git) 
+### [Etcd](https://github.com/coreos/etcd.git) 
 * You can install etcd by executing commands blow:
 	```
 	cd $HOME
