@@ -48,7 +48,7 @@
 	tar -C /usr/local -xzf go1.9.2.linux-amd64.tar.gz
 	echo 'export PATH=$PATH:/usr/local/go/bin' >> /etc/profile
 	echo 'export GOPATH=$HOME/gopath' >> /etc/profile
-        source /etc/profile
+	source /etc/profile
 	```
 
 ### [Etcd](https://github.com/coreos/etcd.git) 
