@@ -69,6 +69,7 @@
 	cd $HOME
 	git clone https://github.com/kubernetes/kubernetes.git
 	cd $HOME/kubernetes
+        git checkout v1.9.0
 	make
 	echo alias kubectl='$HOME/kubernetes/cluster/kubectl.sh' >> /etc/profile
 	ALLOW_PRIVILEGED=true FEATURE_GATES=CSIPersistentVolume=true,MountPropagation=true RUNTIME_CONFIG="storage.k8s.io/v1alpha1=true" LOG_LEVEL=5 hack/local-up-cluster.sh
