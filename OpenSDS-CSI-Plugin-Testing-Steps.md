@@ -12,7 +12,7 @@
 ### Install following packages
 
 	```
-        apt-get install vim git curl make gcc zip
+	apt-get install vim git curl make gcc zip
 	```
 
 ### docker
