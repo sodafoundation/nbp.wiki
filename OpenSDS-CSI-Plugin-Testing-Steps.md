@@ -9,7 +9,7 @@
 	Ubuntu 16.04.2 LTS \n \l
 	```
 
-### Install following packages
+* Install following packages
 
 	```
 	apt-get install vim git curl make gcc zip
