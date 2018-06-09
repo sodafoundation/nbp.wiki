@@ -10,6 +10,7 @@
 	```
 
 ### Install following packages
+
         ```
         apt-get install vim git curl make gcc zip
         ```
@@ -17,6 +18,7 @@
 ### docker
 
 * Install docker
+
         ```
         curl -sSL https://get.docker.com/ | sh
         ```
