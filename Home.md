@@ -14,5 +14,4 @@ such as Cloud Native Computing Foundation, Docker, OpenStack, and Open Container
 * [Minutes of Biweekly Meeting](https://docs.google.com/document/d/1TeXHFx67AvTDy-u4SClineGpiQMnpLI5yflAyP1dQjc/edit#heading=h.40u5hh8o5c2o)
 
 ## Installation and Testing
-* [OpenSDS FlexVolume and Provisioner Testing Steps](OpenSDS-FlexVolume-and-Provisioner-Testing-Steps)
-* [OpenSDS CSI Plugin Testing Steps](OpenSDS-CSI-Plugin-Testing-Steps)
+Please switch to [OpenSDS Wiki](https://github.com/opensds/opensds/wiki) for installing OpenSDS along with cloud platforms.
